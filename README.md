@@ -39,6 +39,19 @@ can improve the reliability of software and AI systems.
 - **Semantic Consistency** — Investigating consistency
   between natural language and formal representations.
 
+
+## GitHub Statistics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shiveringown&show_icons=true&hide_border=true&theme=transparent&title_color=64748b&icon_color=64748b" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiveringown&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=64748b" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=shiveringown&hide_border=true&theme=transparent" />
+</div>
+
+
 ## Tools & Languages
 
 ![Lean](https://img.shields.io/badge/Lean_4-43556c?style=flat-square)
